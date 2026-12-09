@@ -1,0 +1,23 @@
+{
+  "name": "local-breakout",
+  "version": "0.4.0",
+  "private": true,
+  "type": "module",
+  "main": "lib/index.js",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "dsh": ">=0.2.1-rc.2 <0.3.0-0"
+  },
+  "dshGo": {
+    "v": 1,
+    "title": { "zh": "云厌破甲", "en": "Yunyan preset" },
+    "icon": "bolt",
+    "contributes": {
+      "composer.strip": [{ "id": "state", "icon": "bolt" }]
+    }
+  }
+}
